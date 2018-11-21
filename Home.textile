@@ -7,6 +7,7 @@ Here you will find the harvest level of each pickaxe and the various CustomEffec
 
 
 * "Harvest Level":https://github.com/Davoleo/Metallurgy-4-Reforged/wiki/Harvest-Level-of-Pickaxe
+* "Custom Effect of Sword":https://github.com/Davoleo/Metallurgy-4-Reforged/wiki/Custom-Effect-of-Sword
 
 
 
