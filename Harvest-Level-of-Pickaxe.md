@@ -1,7 +1,7 @@
 ### Well! 
 Before reading the list I want to tell you that every pickaxe has its own "**harvest level**"
 
-_(iron pickaxe can broke diamond mineral, wood pickaxe can not broken the diamond ore)._
+_(iron pickaxe can break diamond mineral, wood pickaxe can not break the diamond ore)._
 
 ### List of _Harvest Level_ of _Vanilla_ pickaxe
 
