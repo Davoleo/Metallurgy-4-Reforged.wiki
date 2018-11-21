@@ -3,6 +3,13 @@ Welcome to the Metallurgy-4-Reforged wiki!
 This is a _work in progress_ ( **W.I.P** ) wiki;
 Here you will find the harvest level of each pickaxe and the various CustomEffects.
 
+***
+
+
+* "Harvest Level":https://github.com/Davoleo/Metallurgy-4-Reforged/wiki/Harvest-Level-of-Pickaxe
+
+
+
 
 
 
