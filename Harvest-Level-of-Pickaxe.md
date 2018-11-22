@@ -5,7 +5,7 @@ _(iron pickaxe can break diamond mineral, wood pickaxe can not break the diamond
 
 ### List of _Harvest Level_ of _Vanilla_ pickaxe
 
-**_(Wood : 0, Gold : 0, Stone : 1, Iron : 3, Diamond : 4)_**
+**_(Wood : 1, Gold : 1, Stone : 2, Iron : 3, Diamond : 4)_**
 
 Below I will write you the harvest level list in ascending order
 
