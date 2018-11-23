@@ -14,6 +14,12 @@ Below I will write you the harvest level list in ascending order :
 
 1. Adamantine Ore, Atlarus Ore, Sanguinite Ore;
 
+***
+
+### Metals Block Harvestability
+
+Every Metals Block has an harvestLevel of 2
+
 - Adamantine Ore:          **6**
 - Alduorite Ore:           **3**
 - AstralSilver Ore:        **4**
