@@ -18,4 +18,5 @@
 * **2 Quicksilver** = _1 Mithril + 1 Silver_;
 
 ***
-![](https://cdn.discordapp.com/attachments/515881515830345765/515881573372002314/Banana_che_balla.gif)
+![](https://cdn.discordapp.com/attachments/515881515830345765/515887037014867978/Alloyer_Active.png)
+![](https://cdn.discordapp.com/attachments/515881515830345765/515887039342706708/Alloyer_Processing.gif)
