@@ -19,4 +19,3 @@
 
 ***
 ![](https://cdn.discordapp.com/attachments/515881515830345765/515887037014867978/Alloyer_Active.png)
-![](https://cdn.discordapp.com/attachments/515881515830345765/515887039342706708/Alloyer_Processing.gif)
