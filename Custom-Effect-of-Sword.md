@@ -2,7 +2,7 @@
 
 ***
 
-### Below are listed all the effects of soword PRESENT in the mod.
+### Below are listed all the effects of sword PRESENT in the mod.
 
 * **Shadow Iron Sword** : _You have a 25% chance to blind the enemy for 5 sec_;
 * **Vyroxeres Sword** : _You have a 25% chance to poison the enemy for 5 sec_;
