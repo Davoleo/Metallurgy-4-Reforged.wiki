@@ -10,10 +10,3 @@ Until we add the integration with JEI, you can consult this wiki.
 * "Harvest Level":https://github.com/Davoleo/Metallurgy-4-Reforged/wiki/Harvest-Level-of-Pickaxe
 * "Custom Effect of Sword":https://github.com/Davoleo/Metallurgy-4-Reforged/wiki/Custom-Effect-of-Sword
 * "Recipes of Alloyer":https://github.com/Davoleo/Metallurgy-4-Reforged/wiki/Recipes-of-Alloyer
-
-
-
-
-
-
-
