@@ -21,7 +21,7 @@
 
 ### Below are listed all the sword with enchantment PRESENT in the mod:
 * **Platinum Helmet** : _Curse of Binding_;
-* **Deep Iron Boots* : _Depth Strider III_;
+* **Deep Iron Boots** : _Depth Strider III_;
 
 ***
 
