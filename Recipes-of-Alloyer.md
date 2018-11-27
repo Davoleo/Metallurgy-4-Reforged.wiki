@@ -1,6 +1,6 @@
 ### The recipes of Alloyer are written below : 
 
-* **4 Bronze** = _1 Tin + 4 Bronze_; 
+* **4 Bronze** = _1 Tin + 3 Copper_; 
 * **3 Shadow Steel** = _2 Shadow Iron + 1 Lemurite_;
 * **2 Inolashite** = _1 Alduorite + 1 Ceruclase_;
 * **4 Brass** = _2 Copper + 1 Zinc_;
