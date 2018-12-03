@@ -3,11 +3,11 @@ Before reading the list I want to tell you that every pickaxe has its own "**har
 
 _(iron pickaxe can break diamond mineral, wood pickaxe can not break the diamond ore)._
 
-### List of _Harvest Level_ of _Vanilla_ pickaxe
+### _Vanilla_ pickaxes _Harvest Level_ list
 
 **_(Wood : 1, Gold : 1, Stone : 2, Iron : 3, Diamond : 4)_**
 
-Below I will write you the harvest level list in ascending order
+here's the ore harvest level list in ascending order (from the lowest tier to the highest one):
 
 #### List:
   1. Zinc, Brass, Silver;
