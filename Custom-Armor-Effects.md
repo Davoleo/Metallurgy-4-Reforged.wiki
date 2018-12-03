@@ -1,8 +1,8 @@
-# This section contains only the effects of Armor
+# This section lists the effects of Metallurgy's Armors
 
 ***
 
-### Below are listed all the effects of armor PRESENT in the mod:
+### All the armor effects in the **current** version of the mod are listed below here:
 
 * **Mithril Armor** : _Give Glowing to all entities present in a range of 30 blocks_ **[W.I.P. for Server]**;
 * **Astral Silver Armor** : _Give Jump Boost (Lev 1) who is wearing it_;
@@ -19,10 +19,10 @@
 
 ***
 
-### Below are listed all the sword with enchantment PRESENT in the mod:
+### All the pre-enchanted armors in the **current** version of the mod are listed below here:
 * **Platinum Helmet** : _Curse of Binding_;
 * **Deep Iron Boots** : _Depth Strider III_;
 
 ***
 
-## If you have suggestions for effects, write them in the Issues
+## For any kind of suggestion concerning armor effects, please [check](https://github.com/Davoleo/Metallurgy-4-Reforged/issues) if there's already an issue about your idea or if there's not [open a new one](https://github.com/Davoleo/Metallurgy-4-Reforged/issues/new)
