@@ -1,4 +1,4 @@
-# This section lists the effects of Metallurgy's Armors
+## This section lists the effects of Metallurgy's Armors
 
 ***
 
