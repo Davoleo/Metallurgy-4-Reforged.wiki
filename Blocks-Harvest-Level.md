@@ -1,6 +1,6 @@
-### Ore Harvestability:
+### Ores Harvestability:
 
-Below I will write you the harvest level list in ascending order : 
+Here's the ore harvest level list in ascending order (from the lowest tier to the highest):
 
 1. Copper Ore, Ignatius Ore, Phrometheum Ore, Shadow Iron Ore, Silver Ore, Tin Ore, Zinc Ore;
 
@@ -16,6 +16,6 @@ Below I will write you the harvest level list in ascending order :
 
 ***
 
-### Metals Block Harvestability
+### Metal Blocks Harvestability
 
-_Every_ Metals Block has an harvest level of **2**
+_Every_ Metal Block has an harvest level of **2**
