@@ -9,5 +9,5 @@ Until we add the integration with JEI, you can consult this wiki.
 
 * "Harvest Level of Pickaxe":https://github.com/Davoleo/Metallurgy-4-Reforged/wiki/Pickaxes-Harvest-Level
 * "Custom Tool Effect":https://github.com/Davoleo/Metallurgy-4-Reforged/wiki/Custom-Tools-Effects
-* "Recipes of Alloyer":https://github.com/Davoleo/Metallurgy-4-Reforged/wiki/Recipes-of-Alloyer
+* "Alloyer Recipes":https://github.com/Davoleo/Metallurgy-4-Reforged/wiki/Alloyer-Recipes
 * "Custom Effect of Armor":https://github.com/Davoleo/Metallurgy-4-Reforged/wiki/Custom-Effect-of-Armor
