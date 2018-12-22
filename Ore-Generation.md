@@ -16,7 +16,7 @@ _Name_ : **Minimum** vein size, **Maximum** vein size, **Minimum** y, **Maximum*
 ***
 
 ## Overworld
-_Copper_ : 4, 7, 10, 60;
+_Copper_ :   4, 7, 10, 60;
 
 _Deep iron_ : 3, 5, 10, 30;
 
