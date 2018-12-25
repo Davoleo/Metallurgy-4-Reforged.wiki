@@ -4,7 +4,7 @@
 
 ## Remember that only _the last element_ of the toolist must not have a comma
 
-**Now add this to the axe toollist**
+#### Now add this to the axe toollist
 
 `"metallurgy:adamantine_axe",`
 
@@ -79,7 +79,7 @@
 ***
 
 
-**Now add this to the hoe toollist**
+#### Now add this to the hoe toollist
 
 `"metallurgy:adamantine_hoe",`
 
@@ -155,7 +155,7 @@
 ***
 
 
-**Now add this to the pickaxe toollist**
+#### Now add this to the pickaxe toollist
 
 `"metallurgy:adamantine_pickaxe",`
 
@@ -230,7 +230,7 @@
 
 ***
 
-**Now add this to the shovel toollist**
+#### Now add this to the shovel toollist
 
 `"metallurgy:adamantine_shovel",`
 
