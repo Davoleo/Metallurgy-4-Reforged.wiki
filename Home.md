@@ -5,7 +5,7 @@ This is a _work in progress_ ( **W.I.P** ) wiki;
 Here you can find everything you need :3 .
 
 
-_**If something is missing or you have advice, write to us in the issues**_
+_**If you think something is missing or you have a suggestion, [create an issue](https://github.com/Davoleo/Metallurgy-4-Reforged/issues/new) about it**_
 
 ***
 
