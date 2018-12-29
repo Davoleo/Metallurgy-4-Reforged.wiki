@@ -18,7 +18,7 @@
 
 ***
 
-## For any kind of suggestion concerning tools effects, please [check](https://github.com/Davoleo/Metallurgy-4-Reforged/issues) if there's already an issue about your idea or if there's not [open a new one](https://github.com/Davoleo/Metallurgy-4-Reforged/issues/new)
+### For any kind of suggestion concerning tools effects, please [check](https://github.com/Davoleo/Metallurgy-4-Reforged/issues) if there's already an issue about your idea or if there's not [open a new one](https://github.com/Davoleo/Metallurgy-4-Reforged/issues/new)
 
 _Sanguinite Sword_, gives the possibility of activating the effect depending on the level of luck that the player has.
 For every level of luck, the chance increases by 5% (Luck 1 = 15%; Luck 2 = 20%; Luck 3 = 25%; ETC).
