@@ -11,10 +11,11 @@
 * **Tartarite Sword** : _You have a 20% chance to whitering (Lev 2) the enemy for 3 sec_;
 * **Kalendrite Sword** : _You have a 30% chance to regenerate (Lev 1) yourself for 5 sec_;
 * **Sanguinite Sword** : _You have a 15% (Based on the player's luck) chance to gain 10% of the damage dealt_;
+* **Shadow Steel Sword** : _Increased attack speed based on light (darker is better)_;
 
 ### All the pre-enchanted armors in the current version of the mod are listed below here:
 
-* **Midasium Sword** : _Looting I_
+* **Midasium Sword** : _Looting I_;
 
 ***
 
