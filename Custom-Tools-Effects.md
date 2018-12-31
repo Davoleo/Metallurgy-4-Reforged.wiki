@@ -13,11 +13,24 @@
 * **Sanguinite Sword** : _You have a 15% (Based on the player's luck) chance to gain 10% of the damage dealt_;
 * **Shadow Steel Sword** : _Increased attack speed based on light (darker is better)_;
 
-### All the pre-enchanted armors in the current version of the mod are listed below here:
+### All the pre-enchanted swords in the current version of the mod are listed below here:
 
 * **Midasium Sword** : _Looting I_;
 
 ***
+
+### All the tool effects in the current version of the mod are listed below here:
+
+* **Shadow Steel Tools** : _Increased mining speed based on light **(darker is better)**_;
+
+***
+
+
+### All the pre-enchanted tools in the current version of the mod are listed below here:
+
+* **Midasium Pickaxe** : _Looting I_;
+* **Midasium Axe** : _Looting I_;
+* **Midasium Shovel** : _Looting I_;
 
 ### For any kind of suggestion concerning tools effects, please [check](https://github.com/Davoleo/Metallurgy-4-Reforged/issues) if there's already an issue about your idea or if there's not [open a new one](https://github.com/Davoleo/Metallurgy-4-Reforged/issues/new)
 
