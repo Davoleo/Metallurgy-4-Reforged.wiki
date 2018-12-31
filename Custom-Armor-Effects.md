@@ -19,7 +19,7 @@
 * **Eximite Helmet** : The endermans don't get angry if you look at them _If they are already angry, it does not work_;
 * **Inolashite Armor** : "**One Punch Man Style**", but slower :/ ;
 * **Shadow Steel Armor** : Grants blindness immunity, increased toughness based on light;
-* **Quicksilver Armor** : All your actions will be faster ( Bow attack speed, eating speed, drinking speed _These are the ones we are aware of_)
+* **Quicksilver Armor** : All your actions will be faster ( Bow attack speed, eating speed, drinking speed _These are the ones we are aware of_);
 
 ***
 
