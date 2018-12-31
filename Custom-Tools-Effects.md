@@ -11,7 +11,7 @@
 * **Tartarite Sword** : _You have a 20% chance to whitering (Lev 2) the enemy for 3 sec_;
 * **Kalendrite Sword** : _You have a 30% chance to regenerate (Lev 1) yourself for 5 sec_;
 * **Sanguinite Sword** : _You have a 15% (Based on the player's luck) chance to gain 10% of the damage dealt_;
-* **Shadow Steel Sword** : _Increased attack speed based on light (darker is better)_;
+* **Shadow Steel Sword** : _Increased attack speed based on light **(darker is better)**_;
 * **Orichalcum Sword** : _Give Strenght I for 7 sec when you kill an enemy_;
 * **Celenegil Sword** : _Gives Speed I and Strenght I for 7 sec when you kill an enemy_;
 
