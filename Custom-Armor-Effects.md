@@ -29,4 +29,4 @@
 
 ***
 
-### For any kind of suggestion concerning armor effects, please [check](https://github.com/Davoleo/Metallurgy-4-Reforged/issues) if there's already an issue about your idea or if there's not [open a new one](https://github.com/Davoleo/Metallurgy-4-Reforged/issues/new)
+### For any kind of suggestion concerning armor effects, please [check](https://github.com/Davoleo/Metallurgy-4-Reforged/issues) if there's already an issue about your idea or if there's not open a new one
