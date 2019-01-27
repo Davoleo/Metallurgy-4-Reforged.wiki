@@ -14,3 +14,4 @@ _**If you think something is missing or you have a suggestion, create an issue a
 ## Integration(s) : 
 
 * [Just Enough Items (JEI)](https://minecraft.curseforge.com/projects/jei)
+* [Tinkers' Construct](https://minecraft.curseforge.com/projects/tinkers-construct)
