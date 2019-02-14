@@ -1,4 +1,4 @@
-# Below you will find the list of the various ore
+# Below you will find the list of the ores
 
 # List format
 
