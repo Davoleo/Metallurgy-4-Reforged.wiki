@@ -10,7 +10,7 @@ _Name_ : **Minimum** vein size, **Maximum** vein size, **Minimum** y, **Maximum*
 
 `Silver : 2, 5 + (3), 0, 128;`
 
-`Silver : Minium vein size = 2, Maximum vein size = 5 + (value from 0 to 3), Minimum y = 0, Maximum y = 128`
+`Silver : Minimum vein size = 2, Maximum vein size = 5 + (value from 0 to 3), Minimum y = 0, Maximum y = 128`
 
 
 ***
