@@ -12,7 +12,7 @@ here's the ore harvest level list in ascending order (from the lowest tier to th
 #### List:
   1. Zinc, Brass, Silver;
   1. Copper, Electrum, Ignatius, Shadow Iron, Prometheum;
-  1. Bronze, Hepatizon, Angmallen, Platinum, Shadow Steel, Deep Iron, Black Steel, Infuscolium;
+  1. Bronze, Hepatizon, Angmallen, Platinum, Shadow Steel, Deep Iron, Black Steel;
   1. Damascus Steel, Steel, Midasium, Vyroxeres, Ceruclase, Oureclase, Eximite;
   1. Inolashite, Kalendrite, Amordrine, Astral Silver, Carmot, Mithril, Quicksilver, Haderoth, Desichalkos;
   1. Vulcanite, Orichalcum, Celenegil;
