@@ -13,4 +13,5 @@ In vanilla _Minecraft_, some blocks require a pickaxe of a certain tier to break
 1. **Tartarite Tier**: Tartarite
 
 [Note 1]: This would traditionally be considered _Stone Tier_.
+
 [Note 2]: Yes, Manyullyn pickaxes are cobalt tier. This is behaviour from TConstruct, and we have no control over it.
