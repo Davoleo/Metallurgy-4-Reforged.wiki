@@ -8,7 +8,7 @@ Here's the ore harvest level list in ascending order (from the lowest tier to th
 
 1. Alduorite Ore, Ceruclase Ore, Eximite Ore, Midasium Ore, Oureclase Ore, Manganese Ore;
 
-1. Astral Silver Ore, Carmot Ore, Kalendrite Ore, Meutoite Ore, Mithril Ore, Rubracium Ore, Vyroxeres Ore;
+1. Astral Silver Ore, Carmot Ore, Kalendrite Ore, Meutoite Ore, Mithril Ore, Rubracium Ore, Vyroxeres Ore, Lutetium Ore, Osmium Ore;
 
 1. Orichalcum Ore, Vulcanite Ore;
 
