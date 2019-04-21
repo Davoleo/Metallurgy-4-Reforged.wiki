@@ -2,16 +2,14 @@ In vanilla _Minecraft_, some blocks require a pickaxe of a certain tier to break
 
 ### Tier List:
 
-1. **Stone Tier**: Wood
+0. **Stone Tier**: Wood
 1. **Copper Tier** [Note 1]: Copper, Stone, Zinc, Brass, Silver
 1. **Iron Tier**: Iron, Bronze, Hepatizon, Angmallen, Platinum, Shadow Steel, Deep Iron, Black Steel
 1. **Diamond Tier**: Diamond, Damascus Steel, Steel, Midasium, Vyroxeres, Ceruclase, Oureclase, 
-1. **Cobalt Tier**: Obsidian, Cobalt, Ardite, Manyullyn [Note 2], Aludorite, 
+1. **Cobalt Tier**: Obsidian, Cobalt, Ardite, Manyullyn [Note 1], Aludorite, 
 1. **Manyullyn Tier**: Inolashite, Kalendrite, Amordrine, Astral Silver, Carmot, Mithril, Quicksilver, Haderoth, Desichalkos
 1. **Orichalcum Tier**: Orichalcum, Vulcanite, Celenegil
 1. **Adamantine Tier**: Adamantine, Eximite, Sangunite, Atlarus
 1. **Tartarite Tier**: Tartarite
 
-[Note 1]: This would traditionally be considered _Stone Tier_.
-
-[Note 2]: Yes, Manyullyn pickaxes are cobalt tier. This is behaviour from TConstruct, and we have no control over it.
+[Note 1]: Yes, Manyullyn pickaxes are cobalt tier. This is behaviour from TConstruct, and we have no control over it.
