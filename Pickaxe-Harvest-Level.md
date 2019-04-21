@@ -6,7 +6,7 @@ In vanilla _Minecraft_, some blocks require a pickaxe of a certain tier to break
 1. **Copper Tier**: Copper, Stone, Zinc, Brass, Silver
 1. **Iron Tier**: Iron, Bronze, Hepatizon, Angmallen, Platinum, Shadow Steel, Deep Iron, Black Steel
 1. **Diamond Tier**: Diamond, Damascus Steel, Steel, Midasium, Vyroxeres, Ceruclase, Oureclase, 
-1. **Cobalt Tier**: Obsidian, Cobalt, Ardite, Manyullyn [Note 1], Aludorite, 
+1. **Cobalt Tier**: Obsidian, Cobalt, Ardite, Manyullyn [Note 1], Alduorite, 
 1. **Manyullyn Tier**: Inolashite, Kalendrite, Amordrine, Astral Silver, Carmot, Mithril, Quicksilver, Haderoth, Desichalkos
 1. **Orichalcum Tier**: Orichalcum, Vulcanite, Celenegil
 1. **Adamantine Tier**: Adamantine, Eximite, Sangunite, Atlarus
