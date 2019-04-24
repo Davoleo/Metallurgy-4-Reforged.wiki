@@ -13,3 +13,5 @@ In vanilla _Minecraft_, some blocks require a pickaxe of a certain tier to break
 1. **Tartarite Tier**: Tartarite
 
 [Note 1]: Yes, Manyullyn pickaxes are cobalt tier. This is behaviour from TConstruct, and we have no control over it.
+
+[Note 2]: Side note: if you're struggling with understanding how Block and Pickaxes harvest level work consider installing Waila Harvestability / The One Probe
