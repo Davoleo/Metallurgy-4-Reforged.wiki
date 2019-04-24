@@ -16,6 +16,8 @@ Here's the ore harvest level list in ascending order (from the lowest tier to th
 
 ***
 
+**Side note: if you're struggling with understanding how Block and Pickaxes harvest level work consider installing Waila Harvestability / The One Probe**
+
 ### Metal Blocks Harvestability
 
 _Every_ Metal Block has an harvest level of **2**
