@@ -1,17 +1,16 @@
 Welcome to the Metallurgy-4-Reforged wiki!
  
-This is a _work in progress_ ( **W.I.P** ) wiki;
+This is wiki is **WIP** and it could be subject to major changes in the future
 
-Here you can find everything you need :3 .
+If collapsed, expand the "Pages" box on the right to see all the pages
 
-Expand the section called "Pages" on the right to see all the wiki pages
+_Note: If you think something is missing or you have a suggestion, feel free to create an issue and tell us about it!_
 
+<br><br>
 
-_**If you think something is missing or you have a suggestion, create an issue about it**_
+## Mod Compatibility List: 
+- [Just Enough Items (JEI)](https://minecraft.curseforge.com/projects/jei)
+- [Tinkers' Construct](https://minecraft.curseforge.com/projects/tinkers-construct)
+- [Construct's Armory](https://minecraft.curseforge.com/projects/constructs-armory)
 
-***
-
-## Integration(s) : 
-
-* [Just Enough Items (JEI)](https://minecraft.curseforge.com/projects/jei)
-* [Tinkers' Construct](https://minecraft.curseforge.com/projects/tinkers-construct)
+(These above are some mods Metallurgy has integration with ^^^ )
