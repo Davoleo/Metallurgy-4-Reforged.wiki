@@ -1,5 +1,3 @@
-## Ores
-
 Metallurgy 4: Reforged adds many ores and since mining is one of the core topics of the mod we've prepared a sheet with all the information you might need
 
 Check [Blocks Harvest Level](https://github.com/Davoleo/Metallurgy-4-Reforged/wiki/Blocks-Harvest-Level) for info about ore hardness and harvestability
