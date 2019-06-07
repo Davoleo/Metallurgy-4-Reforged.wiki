@@ -21,6 +21,7 @@ This machine lets you create alloys directly from ingots applying one of the rec
 - **2 Angmallen** = _1 Iron + 1 Gold_
 - **2 Hepatizon** = _1 Infuscolium + 1 Steel_
 - **2 Quicksilver** = _1 Mithril + 1 Silver_
+- **2 Krik** = _1 Osmium + 1 Lutetium_
 
 ---
 ### Crusher Screenshots
