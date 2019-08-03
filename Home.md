@@ -1,4 +1,4 @@
-Welcome to the Metallurgy-4-Reforged wiki!
+### Welcome to the Metallurgy-4-Reforged wiki!
  
 This is wiki is **WIP** and it could be subject to major changes in the future
 
