@@ -20,6 +20,9 @@
 * **Inolashite Armor** : "**One Punch Man Style**", but slower :/ ;
 * **Shadow Steel Armor** : Grants blindness immunity, increased toughness based on light;
 * **Quicksilver Armor** : All your actions will be faster ( Bow attack speed, eating speed, drinking speed _These are the ones we are aware of_);
+* **Osmium Armor** : _Knockback reduction depending on how much armor is worn (LV 1)_;
+* **Lutetium Armor** : _Knockback reduction depending on how much armor is worn (LV 2)_;
+* **Krik Armor** : _Full Armor makes you float around at a certain height that depends from how full the inventory is. **warning!!** If you can not fill the inventory with items, you will not be able to take off the armor and you will never be able to land on the ground again !!_;
 
 ***
 
