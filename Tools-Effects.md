@@ -1,7 +1,5 @@
 # This section lists the effects of Metallurgy's Armours
 
-***
-
 ### All the sword effects in the current version of the mod are listed below here:
 
 * **Shadow Iron Sword** : _You have a 25% chance to blind the enemy for 5 sec_;
