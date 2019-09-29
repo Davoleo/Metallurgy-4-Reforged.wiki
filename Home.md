@@ -13,6 +13,7 @@ _Note: If you think something is missing or you have a suggestion, feel free to 
 - [Tinkers' Construct](https://minecraft.curseforge.com/projects/tinkers-construct)
 - [Construct's Armory](https://minecraft.curseforge.com/projects/constructs-armory)
 - [Industrial Foregoing](https://minecraft.curseforge.com/projects/industrial-foregoing)
-- [ProjectE](https://minecraft.curseforge.com/projects/projecte?gameCategorySlug=mc-mods&projectID=226410g)
+- [ProjectE](https://minecraft.curseforge.com/projects/projecte)
+- [CraftTweaker](https://www.curseforge.com/minecraft/mc-mods/crafttweaker)
 
 (These above are some mods Metallurgy has integration with ^^^ )
