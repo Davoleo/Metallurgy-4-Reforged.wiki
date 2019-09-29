@@ -2,6 +2,10 @@
 The Alloyer is a machine from Metallurgy 4: Reforged that allows you to create metal alloys by blending together 2 ingots from different metals.<br>
 This machine lets you create alloys directly from ingots applying one of the recipes listed below, although during Early-Game you might need to make alloys manually from dust {More info about manual alloy creation in "[The Crusher](http://example.com)"}
 
+### CraftTweaker Integration
+You can add/remove recipes to/from the alloyer via CT's Zenscripts 
+Check out these commented [examples](https://github.com/Davoleo/Metallurgy-4-Reforged/blob/1.12.2/misc/ct_examples.zs#L24)
+
 ---
 ### Alloyer recipes
 
