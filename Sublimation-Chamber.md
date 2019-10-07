@@ -1,4 +1,4 @@
-## The Crusher Machine
+## The Sublimation Chamber
 
 The Sublimation Chamber is a machine from Metallurgy 4: Reforged that allows you to sunblimate various metal blocks into their gaseous form.<br>
 These gases can give you all kinds of different buffs that last way longer than a regular potion (An example use would be taking a breath of carmot before going down for a mine to get haste for quite a lot of minutes)
