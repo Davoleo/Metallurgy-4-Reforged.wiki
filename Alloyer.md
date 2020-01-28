@@ -29,7 +29,7 @@ Check out these commented [examples](https://github.com/Davoleo/Metallurgy-4-Ref
 - **2 Etherium** = _1 Sanguinite + 1 Carmot_
 
 ---
-### Crusher Screenshots
+### Alloyer Screenshots
 
 ![](https://cdn.discordapp.com/attachments/515881515830345765/515887037014867978/Alloyer_Active.png)
 
