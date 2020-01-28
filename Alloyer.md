@@ -26,6 +26,7 @@ Check out these commented [examples](https://github.com/Davoleo/Metallurgy-4-Ref
 - **2 Hepatizon** = _1 Infuscolium + 1 Steel_
 - **2 Quicksilver** = _1 Mithril + 1 Silver_
 - **2 Krik** = _1 Osmium + 1 Lutetium_
+- **2 Etherium** = _1 Sanguinite + 1 Carmot_
 
 ---
 ### Crusher Screenshots
