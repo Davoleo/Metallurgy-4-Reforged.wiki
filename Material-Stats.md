@@ -19,7 +19,7 @@
 | Deep Iron      | 0               | 250             | 6               | 1                    | 14                  |
 | Desichalkos    | 3               | 1800            | 8               | 30                   | 30                  |
 | Electrum       | 3               | 70              | 14              | 30                   | 30                  |
-| Etherium       | 0               | 500             | 75              | 45                   | 35                  |
+| Etherium       | 0               | 500             | 18              | 45                   | 35                  |
 | Eximite        | 5               | 1000            | 8               | 25                   | 25                  |
 | Haderoth       | 6               | 1250            | 12              | 19                   | 19                  |
 | Hepatizon      | 2               | 300             | 8               | 22                   | 22                  |
