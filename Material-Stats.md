@@ -1,5 +1,3 @@
-# Materials Stats
-
 **In Metallurgy every material has its pros and cons, pick one depending on what you need the most and make your equipment out of it! :D**
 
 | Name           | Armor Toughness | Tool Durability | Tool Efficiency | Armor Enchantability | Tool Enchantability |
