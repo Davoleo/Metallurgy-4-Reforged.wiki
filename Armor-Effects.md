@@ -1,4 +1,4 @@
-## This section lists the effects of Metallurgy's Armors
+### This section lists the effects of Metallurgy's Armors
 
 ***
 
@@ -22,7 +22,7 @@
 * **Quicksilver Armor** : All your actions will be faster ( Bow attack speed, eating speed, drinking speed _These are the ones we are aware of_);
 * **Osmium Armor** : _Knockback reduction depending on how much armor is worn (LV 1)_;
 * **Lutetium Armor** : _Knockback reduction depending on how much armor is worn (LV 2)_;
-* **Krik Armor** : _Full Armor makes you float around at a certain height that depends from how full the inventory is. **warning!!** If you can not fill the inventory with items, you will not be able to take off the armor and you will never be able to land on the ground again !!_;
+* **Krik Armor** : Full Armor makes you float at a certain height depending on how much filled your inventory is. You can press the UP arrow or the DOWN arrow to float respectively up and down.  You have a height limit you can't go over while floating, that limit depends on how full your inventory is (excluding the hotbar). There's also an HUD in the bottom-right corner of the screen that shows you, your height level and your limit.
 
 ***
 
