@@ -2,6 +2,8 @@
  
 This is wiki is **WIP** and it could be subject to major changes in the future
 
+If you're just starting out, be sure to check out the [Getting Started Guide](https://github.com/Davoleo/Metallurgy-4-Reforged/wiki/Getting-Started-Guide)
+
 If collapsed, expand the "Pages" box on the right to see all the pages
 
 _Note: If you think something is missing or you have a suggestion, feel free to create an issue and tell us about it!_
