@@ -1,4 +1,4 @@
-# This section lists the effects of Metallurgy's Armours
+### This section lists the effects of Metallurgy Tools
 
 ### All the sword effects in the current version of the mod are listed below here:
 
