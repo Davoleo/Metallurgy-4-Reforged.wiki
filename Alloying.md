@@ -19,7 +19,7 @@ Check out these commented [examples](https://github.com/Davoleo/Metallurgy-4-Ref
 - **1 Electrum** = _1 Silver + 1 Gold_
 - **2 Celenegil** = _1 Orichalcum + Platinum_
 - **2 Amordrine** = _1 Kalendrite + 1 Platinum_
-- **3 Haderoth** = _1 Mithril + 2 Rubracacium_
+- **3 Haderoth** = _1 Mithril + 2 Rubracium_
 - **1 Tartarite** = _1 Adamantine + 1 Atlarus_
 - **2 Desichalkos** = _1 Eximite + 1 Meutoite_
 - **2 Angmallen** = _1 Iron + 1 Gold_
