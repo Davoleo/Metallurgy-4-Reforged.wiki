@@ -2,7 +2,7 @@ _Metallurgy 4: Reforged_ is a Minecraft mod that attempts to dramatically expand
 
 # Basic Progression
 
-Progressing through _Metallurgy 4: Reforged_ is not too dramatically different when compared with the standalone Minecraft experience. Crafting a pickaxe of a given tool level allows you to mine ores of a harder ore level, and so on and so forth. Wood - Stone - Iron - Diamond is no longer the progression path, and there is now many possible metals, allowing for hundreds of potential progression paths. The tier list of ores can be found [here](https://github.com/Davoleo/Metallurgy-4-Reforged/wiki/Blocks-Harvest-Level), while the tier list for pickaxes can be found [here](https://github.com/Davoleo/Metallurgy-4-Reforged/wiki/Pickaxe-Harvest-Level).
+Progressing through _Metallurgy 4: Reforged_ is not too dramatically different when compared with the standalone Minecraft experience. Crafting a pickaxe of a given tool level allows you to mine ores of a harder ore level, and so on and so forth. Wood - Stone - Iron - Diamond is no longer the progression path, and there is now many possible metals, allowing for hundreds of potential progression paths. The tier list of ores and tools can be found [here](https://github.com/Davoleo/Metallurgy-4-Reforged/wiki/Harvest-Level).
 
 There is an optional intermediate step before iron if you wish for more durable tools, using Copper and Silver.
 
