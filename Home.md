@@ -18,4 +18,4 @@ _Note: If you think something is missing or you have a suggestion, feel free to 
 - [ProjectE](https://minecraft.curseforge.com/projects/projecte)
 - [CraftTweaker](https://www.curseforge.com/minecraft/mc-mods/crafttweaker)
 
-(These above are some mods Metallurgy has integration with ^^^ )
+(These above are some mods Metallurgy is integrated with ^^^ )
