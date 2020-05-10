@@ -6,7 +6,7 @@
 * **Vyroxeres Sword** : _You have a 25% chance to poison the enemy for 5 sec_;
 * **Ignatius Sword** : _You have a 15% chance set on fire the enemy for 5 sec_;
 * **Vulcanite Sword** : _You have a 30% chance set on fire the enemy for 5 sec_;
-* **Tartarite Sword** : _You have a 20% chance to withering (Level 2) the enemy for 3 sec_;
+* **Tartarite Sword** : _You have a 20% chance to wither (Level 2) the enemy for 3 sec_;
 * **Kalendrite Sword** : _You have a 30% chance to regenerate (Level 1) yourself for 5 sec_;
 * **Sanguinite Sword** : _You have a 15% (Based on the player's luck) chance to gain 10% of the damage dealt_;
 * **Shadow Steel Sword** : _Increased attack speed based on light **(darker is better)**_;
