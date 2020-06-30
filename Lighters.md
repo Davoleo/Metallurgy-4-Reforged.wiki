@@ -1,4 +1,3 @@
-## Lighters
 Metallurgy has 2 new kinds of lighters:<br>
 They both follow **Minecraft's Flint and Steel** pattern.<br>
 Although the used metals are:
