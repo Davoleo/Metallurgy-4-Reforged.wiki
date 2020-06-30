@@ -8,10 +8,6 @@ Although keeping that shield up is really tiring hence why there's a time limit 
 ![lemurite 3rd person](https://i.imgur.com/P0JwFPV.gif)
 
 
-<iframe width="560" height="315"
-src="https://streamable.com/wx9u57" 
-frameborder="0" 
-allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" 
-allowfullscreen></iframe>
+<div style="width:100%;height:0px;position:relative;padding-bottom:60.088%;"><iframe src="https://streamable.com/e/wx9u57" frameborder="0" width="100%" height="100%" allowfullscreen style="width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;"></iframe></div>
 
 <video>https://streamable.com/wx9u57</video>
