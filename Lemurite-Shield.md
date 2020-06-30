@@ -7,4 +7,11 @@ Although keeping that shield up is really tiring hence why there's a time limit 
 #### Showcase
 ![lemurite 3rd person](https://i.imgur.com/P0JwFPV.gif)
 
-https://streamable.com/wx9u57
+
+<iframe width="560" height="315"
+src="https://streamable.com/wx9u57" 
+frameborder="0" 
+allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" 
+allowfullscreen></iframe>
+
+<video>https://streamable.com/wx9u57</video>
