@@ -1,4 +1,4 @@
-## The Crusher Machine
+## The Crusher
 The Crusher is a machine from Metallurgy 4: Reforged that allows you to crush different ingredients into their dust form.<br>
 
 ### Ore Doubling
