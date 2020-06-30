@@ -25,4 +25,4 @@ It also generates a block of lava in the position you're targetting if you shift
 
 ![Fire](https://i.imgur.com/fwYVaIB.png)
 
-![Lava](https://i.imgur.com/fwYVaIB.png)
+![Lava](https://i.imgur.com/DNejoqr.png)
