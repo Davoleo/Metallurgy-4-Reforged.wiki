@@ -19,6 +19,7 @@
 * **Eximite Helmet** : The endermans don't get angry if you look at them _If they are already angry, it does not work_;
 * **Inolashite Armor** : "**One Punch Man Style**", but slower :/ ;
 * **Shadow Steel Armor** : Grants blindness immunity, increased toughness based on light;
+* **Etherium Armor** :  Who is wearing it can pass through blocks while sneaking
 * **Quicksilver Armor** : All your actions will be faster ( Bow attack speed, eating speed, drinking speed _These are the ones we are aware of_);
 * **Osmium Armor** : _Knockback reduction depending on how much armor is worn (LV 1)_;
 * **Lutetium Armor** : _Knockback reduction depending on how much armor is worn (LV 2)_;
