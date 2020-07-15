@@ -5,7 +5,7 @@
 * **Shadow Iron Sword** : _You have a 25% chance to blind the enemy for 5 sec_;
 * **Vyroxeres Sword** : _You have a 25% chance to poison the enemy for 5 sec_;
 * **Ignatius Sword** : _You have a 60% chance set on fire the enemy for 5 sec_;
-* **Vulcanite Sword** : _It sets on fire for 3 seconds every entity near the enemy, and sets on fire the enemy itself for 5 seconds
+* **Vulcanite Sword** : It sets on fire for 3 seconds every entity near the enemy, and sets on fire the enemy itself for 5 seconds
 * **Tartarite Sword** : _You have a 20% chance to wither (Level 2) the enemy for 3 sec_;
 * **Kalendrite Sword** : _You have a 30% chance to regenerate (Level 1) yourself for 5 sec_;
 * **Sanguinite Sword** : _You have a 15% (Based on the player's luck) chance to gain 10% of the damage dealt_;
