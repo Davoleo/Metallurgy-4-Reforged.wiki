@@ -2,8 +2,6 @@
 
 ***
 
-### All the armor effects in the **current** version of the mod are listed below here:
-
 * **Mithril Armor** : _Give Glowing to all entities present in a range of 30 blocks_ **[W.I.P. for Server]**;
 * **Astral Silver Armor** : _Give Jump Boost (Lev 1) who is wearing it_;
 * **Celenegil Armor** : _Give Resistence (Lev 3) who is wearing it_;
