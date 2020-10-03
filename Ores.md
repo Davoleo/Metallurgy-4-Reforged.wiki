@@ -23,7 +23,7 @@ Oureclase		|   0  | 	128	|	5     |		UNCOMMON
 Infuscolium	    |   10  | 	72	|	7     |		UNCOMMON
 Adamantine	    |   10  | 	40	|	6     |		RARE
 Rubracium		|   0  | 	30	|	3     |		UNCOMMON
-Atlarus		    |   0  | 	64	|	3     |		RARE
+Atlarus		    |   12  | 	48	|	6     |		RARE
 Carmot		    |   32 | 	64	|	6     |		UNCOMMON
 Mithril		    |   32 | 	128	|	5     |		ULTRA_RARE
 Zinc			|   0  | 	128	|	8     |		COMMON
