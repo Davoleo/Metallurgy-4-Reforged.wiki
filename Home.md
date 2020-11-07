@@ -6,6 +6,8 @@ If you're just starting out, be sure to check out the [Getting Started Guide](ht
 
 If collapsed, expand the "Pages" box on the right to see all the pages
 
+If you're curious about when each mod feature was implemented checkout the changelog [here](https://github.com/Davoleo/Metallurgy-4-Reforged/blob/master/Changelog.md)
+
 _Note: If you think something is missing or you have a suggestion, feel free to create an issue and tell us about it! - otherwise you can even edit the wiki by yourself_
 
 <br><br>
