@@ -33,8 +33,10 @@ Here's the ore harvest level list in ascending order (from the lowest tier to th
 6. Adamantine Ore, Atlarus Ore, Sanguinite Ore;
 
 ---
-Here's also a harvestability chart of all the ores and what pickaxe they can be mined by:
+
+### Here's also a harvestability chart of all the ores and what pickaxe they can be mined by:
 ![Harvestability_Chart](https://cdn.discordapp.com/attachments/480092624905306112/812261874606931979/M4R_-_Mineability_Chart.png)
+
 ---
 
 ### Metal Blocks Harvestability
