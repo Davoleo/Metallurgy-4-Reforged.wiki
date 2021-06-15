@@ -4,7 +4,7 @@ This machine lets you create alloys directly from ingots applying one of the rec
 
 ### CraftTweaker Integration
 You can add/remove recipes to/from the Alloyer via CT's Zenscripts 
-Check out these commented [examples](https://github.com/Davoleo/Metallurgy-4-Reforged/blob/1.12.2/misc/ct_examples.zs#L24)
+Check out these commented [examples](https://github.com/Davoleo/Metallurgy-4-Reforged/blob/master/misc/ct_examples.zs#L24)
 
 ---
 ### Alloyer recipes
