@@ -9,7 +9,7 @@ If for some reasons you need to make some alloys but you still can't afford your
 
 ### CraftTweaker Integration
 You can add/remove recipes to/from the Crusher via CT's Zenscripts 
-Check out these commented [examples](https://github.com/Davoleo/Metallurgy-4-Reforged/blob/1.12.2/misc/ct_examples.zs#L9)
+Check out these commented [examples](https://github.com/Davoleo/Metallurgy-4-Reforged/blob/master/misc/ct_examples.zs#L9)
 
 #### Crusher Recipes
 You can crush _any_ kind of metal in the crusher, even most metals from other mods.
