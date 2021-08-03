@@ -20,5 +20,6 @@ _Note: If you think something is missing or you have a suggestion, feel free to 
 - [ProjectE](https://minecraft.curseforge.com/projects/projecte) {first in 0.2.1 and onwards}
 - [CraftTweaker](https://www.curseforge.com/minecraft/mc-mods/crafttweaker) {first in 0.2.3 and onwards}
 - [Silent's Gems](https://www.curseforge.com/minecraft/mc-mods/silents-gems) {first in 1.1.0 and onwards}
+- [Armor Chroma](https://www.curseforge.com/minecraft/mc-mods/armor-chroma) {first in 1.2.10 and onwards}
 
 (These above are some mods Metallurgy is integrated with ^^^ )
