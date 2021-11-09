@@ -26,7 +26,7 @@ _Note: Any Wood planks work in the recipe (for more information install JEI)_
 
 #### Showcase
 
-![ceruclase 3rd person](https://i.imgur.com/mhhMwMj.gif)
+<img src="https://i.imgur.com/mhhMwMj.gif" alt="ceruclase 3rd person">
 
 # Offensive Shields (Bucklers)
 
