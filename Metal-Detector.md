@@ -7,8 +7,8 @@ First you need to provide it up to 3 metal samples (metal ingots) that define wh
 
 ![metal samples](https://i.imgur.com/wUlBuox.png)
 
-Once you provide the metal samples the metal detector will gain a durability of: **100 * number of samples provided**.<br>
-Now when you hold right-click selected ore types near you will be highlighted.<br>
+Once you provide the metal samples the metal detector will gain a durability of: `100 * number of samples provided`.<br>
+You can then right-click and selected ore types near you will be highlighted for a short period of time.<br>
 Once the metal detector reaches 0 durability it won't break but it'll restore to its empty version ready to be provided again with new metals
 
 You can also clear metal detectors' saved metal sample by placing one in a crafting grid like so:
@@ -16,4 +16,4 @@ You can also clear metal detectors' saved metal sample by placing one in a craft
 
 #### Screenshots
 
-![in-world highlist](https://i.imgur.com/8bPWG65.png)
+![in-world highlits](https://i.imgur.com/8bPWG65.png)
