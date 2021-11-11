@@ -49,7 +49,7 @@ Has the special property of creating explosions launching enemies back away from
 
 #### Showcase
 
-![vulcanite buckler showcase 1](https://i.imgur.com/L7WfxSE.gif)
+[Vulcanite Buckler Showcase](https://i.imgur.com/L7WfxSE.mp4)
 
 ![vulcanite buckler showcase 2](https://i.imgur.com/7DiurD6.gif)
 
@@ -61,4 +61,4 @@ furthermore the enemy is teleported within melee reach to be attacked directly.
 
 ![orichalcum buckler recipe](https://i.imgur.com/Qhu8Wpu.png)
 
-![orichalcum buckler showcase](https://i.imgur.com/kGwRfpA.gif)
+[Orichalcum Buckler showcase](https://i.imgur.com/kGwRfpA.mp4)
