@@ -9,4 +9,4 @@ The only take-down is that every hit when keeping an enemy stunned costs half a 
 
 #### Showcase
 
-https://i.imgur.com/g8eYidf.mp4
+![showcase](./gadgets/rubracium_gauntlets.gif)
