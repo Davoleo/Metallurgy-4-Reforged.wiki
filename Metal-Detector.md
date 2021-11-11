@@ -16,4 +16,4 @@ You can also clear metal detectors' saved metal sample by placing one in a craft
 
 #### Screenshots
 
-![in-world highlits](https://i.imgur.com/8bPWG65.png)
+![in-world highlights](https://i.imgur.com/8bPWG65.png)
