@@ -24,7 +24,7 @@ This shield creates a temporary barrier of Ice blocks around you and entities th
 You can use this shield as a barrier to temporarily hide you and your friends from the rest of the enemies.
 _Note: Any Wood planks work in the recipe (for more information install JEI)_
 
-[Ceruclase Shield showcase](https://i.imgur.com/mhhMwMj.mp4)
+![ceruclase shield showcase](./shields/ceruclase_shield.gif)
 
 # Offensive Shields (Bucklers)
 
@@ -49,7 +49,7 @@ Has the special property of creating explosions launching enemies back away from
 
 #### Showcase
 
-[Vulcanite Buckler Showcase](https://i.imgur.com/L7WfxSE.mp4)
+![vulcanite buckler showcase](./shields/vulcanite_buckler.gif)
 
 ![vulcanite buckler showcase 2](https://i.imgur.com/7DiurD6.gif)
 
@@ -61,4 +61,4 @@ furthermore the enemy is teleported within melee reach to be attacked directly.
 
 ![orichalcum buckler recipe](https://i.imgur.com/Qhu8Wpu.png)
 
-![Orichalcum Buckler showcase](./shields/orichalcum_buckler.gif)
+![orichalcum buckler showcase](./shields/orichalcum_buckler.gif)
