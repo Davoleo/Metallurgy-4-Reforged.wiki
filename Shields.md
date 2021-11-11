@@ -61,4 +61,4 @@ furthermore the enemy is teleported within melee reach to be attacked directly.
 
 ![orichalcum buckler recipe](https://i.imgur.com/Qhu8Wpu.png)
 
-[Orichalcum Buckler showcase](https://i.imgur.com/kGwRfpA.mp4)
+![Orichalcum Buckler showcase](./shields/orichalcum_buckler.gif)
