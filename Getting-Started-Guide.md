@@ -6,6 +6,9 @@ Progressing through _Metallurgy 4: Reforged_ is not too dramatically different w
 
 There is an optional intermediate step before iron if you wish for more durable tools, using Copper and Silver.
 
+You can peek at the Mod Advancements for more information about each metal and the progression you can follow.<br>
+There are some tooltips under ingot and ore items as well, there you can see what tier each metal is part of.
+
 ## Alloys
 
 Some metals, such as steel, are not taken from the ground. They must be created by combining metals together in a real-world process known as **Alloying**. Alloying can be done using machines that exist in the mod, or through similar methods in mods such as Tinker's Construct. A full list of recipies for alloys can be found [here](https://github.com/Davoleo/Metallurgy-4-Reforged/wiki/Alloyer-Recipes).
