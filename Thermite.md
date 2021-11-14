@@ -11,7 +11,7 @@ Like coal the amount of items that this fuel smelts is 8 although it can be used
 
 This dust is very important to smelt high-tier Metallurgy ores in Tinkers' constructs smeltery.
 
-While trying to melt high-tier ores you might come across this situation:
+While trying to melt high-tier ores you might come across this situation:<br>
 ![not_enough_heat](./thermite/not_enough_heat.png)
 
 You'll need a better fuel (Fluid Thermite) to melt those ores, here are the steps to produce it:
