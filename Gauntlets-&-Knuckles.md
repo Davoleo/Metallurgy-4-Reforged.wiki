@@ -1,3 +1,16 @@
+## Brass Knuckles
+
+Brass Knuckles are a lighter, simpler and weaker version of Rubracium Gauntlets.
+
+It's a Metallurgy exclusive type of weapon that has low damage but very high attack speed.<br>
+This weapon is perfect if you want to engage in berserk-style melee combat and you still can't afford Rubracium Gauntlets.
+
+_Note: Being a lighter weapon Brass Knuckles don't stun or knockback enemies as much as Rubracium Gauntlet do_
+
+![recipe_and_item](./gadgets/brass_knuckles_recipe.png)
+
+## Rubracium Gauntlets
+
 Rubracium Gauntlets are **special weapon gadgets** that allow the player to engage in combat with a special style.
 
 **Continuous hits** to enemies *stun them*;<br>
