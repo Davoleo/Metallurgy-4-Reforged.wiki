@@ -1,18 +1,18 @@
 
 # Electrum Magnet
 
-Electrum Magnet is a gadget item in Metallurgy 4: Reforged that can be used to attract dropped items to your inventory.
-It can be used in 3 different modes:
-- Disabled: Won't attract any item
-- Metal Items only: Will only attract items that are made of metal and ore according to Metallurgy
-- Enabled: Will attract all items
+Electrum Magnet is a gadget item in Metallurgy 4: Reforged that can be used to **attract dropped items** to your inventory.<br>
+It can be used in *3* different modes:
+- **Disabled**: Won't attract any item
+- **Metal Items only**: Will only attract items that are made of metal and ore according to Metallurgy
+- **Enabled**: Will attract all items
 
 You can cycle through these 3 modes by shift right clicking the magnet.
 
-_Note: Every mode has a different combination of texture and glint state to represent the different magnet states_
+_Note: Every mode has a different combination of texture and glint state to represent the different magnet states_<br>
 _Note: The current selected mode is also written in the item's tooltip_
 
-Recipe:
+Recipe:<br>
 ![Electrum Magnet Recipe](./gadgets/electrum_magnet_recipe.png)
 
 
