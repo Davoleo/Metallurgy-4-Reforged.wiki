@@ -60,3 +60,12 @@ If you crush potash inside Metallurgy's crusher you get a potash powder that can
 ![potash fertilizer recipe](https://i.imgur.com/yoaTaWR.png)
 
 ![potash fertilizer usage](https://i.imgur.com/CAVkNGI.png)
+
+# Phosphorus Lamp
+
+It's a special Block Lamp that can be placed on the ground, on walls or on the ceiling; 
+this lamp while giving off a really faint light also denies mob spawning in an `16x8x16` area around the lamp (coords: `X-Y-Z`)
+
+![phosphorus lamp showcase](./gadgets/phosphorus_lamp.png)
+
+![phosphorus lamp recipe](./gadgets/phosphorus_lamp_recipe.png)
