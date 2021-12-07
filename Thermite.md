@@ -26,12 +26,12 @@ _Note: After replacing Lava with Thermite in the Smeltery Fuel Tank you might ne
 **Crafting Thermite Dust**<br>
 ![thermite_recipe](./thermite/recipe.png)
 
-**Melting Thermite Dust in the Smeltery**<br>
+**Melting Thermite Dust in the Smeltery**:<br>
 ![melting_thermite](./thermite/melting.png)
 ![molten_thermite](./thermite/molten.png)
 
-**Casting Molten thermite into a bucket**<br>
+**Casting Molten thermite into a bucket**:<br>
 ![casting_molten_thermite](./thermite/casting.gif)
 
-**Replacing Lava Fuel with Molten Thermite**<br>
+**Replacing Lava Fuel with Molten Thermite**:<br>
 ![replacing](./thermite/replacing.gif)
