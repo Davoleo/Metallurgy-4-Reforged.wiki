@@ -1,3 +1,23 @@
+
+# Electrum Magnet
+
+Electrum Magnet is a gadget item in Metallurgy 4: Reforged that can be used to attract dropped items to your inventory.
+It can be used in 3 different modes:
+- Disabled: Won't attract any item
+- Metal Items only: Will only attract items that are made of metal and ore according to Metallurgy
+- Enabled: Will attract all items
+
+You can cycle through these 3 modes by shift right clicking the magnet.
+
+_Note: Every mode has a different combination of texture and glint state to represent the different magnet states_
+_Note: The current selected mode is also written in the item's tooltip_
+
+Recipe:
+![Electrum Magnet Recipe](./gadgets/electrum_magnet_recipe.png)
+
+
+# Lighters
+
 Metallurgy 4: Reforged has 2 new kinds of lighters:<br>
 They both follow **Minecraft's Flint and Steel** pattern.<br>
 Although the used metals are:
@@ -32,3 +52,11 @@ Side note: _Flint and Vulcanite has 500 total durability_
 ![Fire](https://i.imgur.com/fwYVaIB.png)
 
 ![Lava](https://i.imgur.com/DNejoqr.png)
+
+# Potash Fertilizer
+
+If you crush potash inside Metallurgy's crusher you get a potash powder that can be used as an artificial fertilizer for grass and crops:
+
+![potash fertilizer recipe](https://i.imgur.com/yoaTaWR.png)
+
+![potash fertilizer usage](https://i.imgur.com/CAVkNGI.png)
