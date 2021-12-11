@@ -1,7 +1,7 @@
 In vanilla _Minecraft_, some blocks require a pickaxe of a **certain tier to break**.<br> This is a core concept as well as is also expanded upon in _Metallurgy 4: Reforged_, with harvest levels now reaching an 8th tier (Previously 4). The following are the list of tiers and their respective metals:
 
 #### Metal Blocks Harvestability
-_Every_ Metal Block has an harvest level of **1**
+_Every_ Metal Block has a harvest level of **1**
 
 ---
 
