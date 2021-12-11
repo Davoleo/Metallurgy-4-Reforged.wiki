@@ -41,9 +41,9 @@ Here you can see **milestone metals** _(ones that have bold names)_, that are th
 Here you can also see whether a metal is **primitive** or is an **alloy**, and if it's an alloy you can see the **ingredients** you need to create it
 
 _Note: This kind of progression tree is also present in-game in the mod's advancements GUI_
-_Note: Since the tree is **very big** and Github might shrink the preview to make it fit the wiki page you can click on the image to open it in a new tab!_
+_Note: Since the tree is **very big** and Github might shrink the preview to make it fit the wiki page you can click on the image to open the source image!_
 
-<a href="https://ovo.owo.vc/UvU/ovo/uwU/Uwu" target="_blank">![Progression Graph](https://ovo.owo.vc/UvU/ovo/uwU/Uwu)</a>
+[![Progression Graph](https://ovo.owo.vc/UvU/ovo/uwU/Uwu)](https://ovo.owo.vc/UvU/ovo/uwU/Uwu)
 
 ---
 
