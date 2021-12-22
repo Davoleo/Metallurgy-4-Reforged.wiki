@@ -1,24 +1,31 @@
 ## The Crusher
-The Crusher is a machine from Metallurgy 4: Reforged that allows you to crush different ingredients into their dust form.<br>
+The Crusher is a machine from Metallurgy 4: Reforged that allows you to crush different ingredients into their dust form.
+Differently from the [Alloyer](./Alloyer.md) this machine requires a tier 3 metal (Oureclase) as well as a bimetal structure block and steel,
+so you won't be able to craft this machine if you don't have these required materials.
+The actual crafting recipe is shown here below:
+![crusher_recipe](./machines/crusher_recipe.png)
 
 ### Ore Doubling
-Some of the benefits of crushing metals instead of smelting them directly are that if you crush them first you get double the output of dust meaning you get 2 ingots for each piece of ore you mine.
+One of the benefits of crushing ores instead of smelting directly in a furnace is you get double the output of dust after crushing ores, meaning you get 2 ingots for each piece of ore you mine.
 
 ### Manual Alloys
-If for some reasons you need to make some alloys but you still can't afford yourself an [Alloyer](https://github.com/Davoleo/Metallurgy-4-Reforged/wiki/Alloying), you can just use the crusher to pulverize the ingredients of the alloy and then combine them in a crafting grid to blend them together and then smelt them in a furnace to get the ingot form of the alloy.
+Some people prefer to keep their metal stock in the form of dusts,
+these players might be interested in Manual Alloying:
+a process to blend together 2 metal dusts to create alloy blend then smelt this new dust to create the alloy.
+You might think this is useless once you've made yourself an [Alloyer](./Alloying.md), but it is still possible to do it, and it might be convenient to build alloys directly from dusts if you have access to a [Crusher](#the-crusher).
 
 ### CraftTweaker Integration
 You can add/remove recipes to/from the Crusher via CT's Zenscripts 
 Check out these commented [examples](https://github.com/Davoleo/Metallurgy-4-Reforged/blob/master/misc/ct_examples.zs#L9)
 
-#### Crusher Recipes
-You can crush _any_ kind of metal in the crusher, even most metals from other mods.
-If you want a nice in-game list of all the recipes feel free to install "Just Enough Items"
+## Crusher Recipes
+You can crush _any_ kind of metal in the crusher, even metals from other mods.
+If you want a nice in-game list of all the recipes install [Just Enough Items](https://www.curseforge.com/minecraft/mc-mods/jei)
 
 ---
 
-#### Screenshots
+### Screenshots
 
-![](https://cdn.discordapp.com/attachments/486546268806578199/630864172812468227/unknown.png)
+![crusher in-world screenshot](./machines/crusher.png)
 
-![](https://i.imgur.com/jrBJalC.png)
+![crusher gui](./machines/crusher_gui.png)

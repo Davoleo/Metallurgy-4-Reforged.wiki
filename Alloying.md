@@ -7,9 +7,9 @@ The block in the center of the recipe is a **Bimetal Structure block**: you can 
 
 ![alloyer recipe](./machines/alloyer_recipe.png)
 
-Read the page about "[The Crusher](https://github.com/Davoleo/Metallurgy-4-Reforged/wiki/Crusher)" to learn more about metal duplication and manual alloying.
+Read the page about "[The Crusher](./Crusher.md)" to learn more about metal duplication and manual alloying.
 
-_Extra Tip: Try out [Thermite](https://github.com/Davoleo/Metallurgy-4-Reforged/wiki/Thermite) as a fuel for this machine!_
+_Extra Tip: Try out [Thermite](./Thermite.md) as a fuel for this machine!_
 
 ### CraftTweaker Integration
 You can add/remove recipes to/from the Alloyer via CT's Zenscripts<br>
