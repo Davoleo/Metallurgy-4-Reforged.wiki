@@ -35,8 +35,6 @@ Osmium		    |   3         | 	10	     |	6            |	UNCOMMON
 Sulfur		    |   0         | 	15	     |	6            |	UNCOMMON
 Phosphorite	    |   0         | 	100	     |	5            |	UNCOMMON
 Potash		    |   32        | 	72	     |	7            |	COMMON
-    
-<br>
 
 ###	 Nether Ores
 Ore Name     | Min Y level | Max Y level  | Avg Vein Size | Rarity
@@ -53,13 +51,13 @@ Kalendrite   |   27        |    120	      |	5	          |	UNCOMMON
 Vulcanite    |   27        |    39	      |	5	          |	UNCOMMON
 Sanguinite   |   0         |    128	      |	4	          |	RARE*
 
-<br>
-
 ### End Ores
 Ore Name | Min Y level | Max Y level  | Avg Vein Size | Rarity
 -------- | ----------  | ------------ | ---------     | -------
 Eximite  |   0         |    128	      |	7	          |	COMMON
 Meutoite |   0         |    128	      |	7	          |	COMMON
+
+---
 
 ### Special Ore Generation
 - **Prometheum**: Only generates in the following biomes:
