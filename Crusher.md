@@ -5,6 +5,8 @@ so you won't be able to craft this machine if you don't have these required mate
 The actual crafting recipe is shown here below:<br>
 ![crusher recipe](./machines/crusher_recipe.png)
 
+_Extra Tip: Try out [Thermite](./Thermite) as a fuel for this machine!_
+
 ### Ore Doubling
 One of the benefits of crushing ores instead of smelting directly in a furnace is you get double the output of dust after crushing ores, meaning you get 2 ingots for each piece of ore you mine.
 
