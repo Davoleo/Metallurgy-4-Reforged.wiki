@@ -1,6 +1,6 @@
 Metallurgy 4: Reforged adds many ores and since mining is one of the core topics of the mod we've prepared a sheet with all the information you might need
 
-Check [Harvest Levels](https://github.com/Davoleo/Metallurgy-4-Reforged/wiki/Harvest-Levels) for info about ore hardness and harvestability
+Check [Harvest Levels](./Harvest-Levels) for info about ore hardness and harvestability
 
 ### Rarities are normalized to these standard values:
 
