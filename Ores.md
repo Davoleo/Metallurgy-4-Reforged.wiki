@@ -30,7 +30,7 @@ Zinc			|   0         | 	128	     |	8            |	COMMON
 Orichalcum	    |   0         | 	128	     |	6            |	UNCOMMON
 Astral Silver	|   40        | 	140	     |	6            |	UNCOMMON
 Silver		    |   0         | 	128	     |	8            |	UNCOMMON
-Platinum		|   0         | 	80	     |	4            |	RARE
+Platinum		|   0         | 	80	     |	4            |	RARE*
 Osmium		    |   3         | 	10	     |	6            |	UNCOMMON
 Sulfur		    |   0         | 	15	     |	6            |	UNCOMMON
 Phosphorite	    |   0         | 	100	     |	5            |	UNCOMMON
@@ -51,7 +51,7 @@ Ceruclase    |   0         |    127	      |	5             |	RARE
 Alduorite    |   70        |    127	      |	4	          |	UNCOMMON
 Kalendrite   |   27        |    120	      |	5	          |	UNCOMMON
 Vulcanite    |   27        |    39	      |	5	          |	UNCOMMON
-Sanguinite   |   0         |    128	      |	4	          |	RARE
+Sanguinite   |   0         |    128	      |	4	          |	RARE*
 
 <br>
 
@@ -60,3 +60,23 @@ Ore Name | Min Y level | Max Y level  | Avg Vein Size | Rarity
 -------- | ----------  | ------------ | ---------     | -------
 Eximite  |   0         |    128	      |	7	          |	COMMON
 Meutoite |   0         |    128	      |	7	          |	COMMON
+
+### Special Ore Generation
+- **Prometheum**: Only generates in the following biomes:
+    - `minecraft:jungle`
+    - `minecraft:jungle_hills`
+    - `minecraft:jungle_edge`
+- **Deep Iron**: Only generates in the following biomes:
+    - `minecraft:ocean`
+    - `minecraft:beaches`
+    - `minecraft:river`
+    - `minecraft:frozen_river`
+    - `minecraft:frozen_ocean`
+    - `minecraft:stone_beach`
+    - `minecraft:cold_beach`
+- **Rubracium**: Generates 100% more frequently next to lava blocks
+- **Astral Silver**: Generates 100% more frequently above Y 80
+- **Platinum**: Generates with UNCOMMON rarity in Warm biomes and with RARE rarity in all other biomes
+- **Shadow Iron**: Minimum and Maximum Y level are inverted in the table because the ore generates outside the displayed range (above Y 100 and below Y 30)
+- **Sanguinite**: Generates with COMMON rarity near Nether Fortresses and with RARE rarity otherwise.
+- **Eximite**: Does not generate on the Central Island in The End (only generates outside of it)
