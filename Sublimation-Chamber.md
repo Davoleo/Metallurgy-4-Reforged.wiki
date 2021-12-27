@@ -4,7 +4,7 @@ The Sublimation Chamber is a *late-game machine* from Metallurgy 4: Reforged tha
 You can make this machine through the following recipe:
 ![chamber recipe](./machines/chamber_recipe.png)
 
-These gases can give you all kinds of different buffs that last much longer than a regular potions, 
+These gases can give you all kinds of different buffs that last much longer than a regular potions.
 
 ### Interacting with the Chamber:
 
