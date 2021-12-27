@@ -1,17 +1,19 @@
 ## The Sublimation Chamber
 
-The Sublimation Chamber is a late-game machine from Metallurgy 4: Reforged that allows you to sublimate various metal blocks into their gaseous form; You can use it to take advantage of metals you have mined but you're not using to make tools or equipment in this machine that works kind of like a beacon.
+The Sublimation Chamber is a *late-game machine* from Metallurgy 4: Reforged that allows you to **sublimate various metal blocks** into their gaseous form; You can use it to take advantage of metals you have mined but you're not using to make tools or equipment in this machine that works kind of like a beacon.
 You can make this machine through the following recipe:
 ![chamber recipe](./machines/chamber_recipe.png)
 
 These gases can give you all kinds of different buffs that last much longer than a regular potions, 
 
-**Interacting with the Chamber:**
+### Interacting with the Chamber:**
 
-The Sublimation Chamber has no GUI, you can put metal blocks in from the top and any kind of fuel from the front of the block.
+The Sublimation Chamber has *no GUI*, you can put metal blocks in from the top and any kind of fuel from the front of the block.
 
 When broken the chamber will retain all information about its inventory and the active effect, if placed again it'll then resume working.<br>
 _Extra Note: when stored as an item you can see the active effect and its remaining time in the item's tooltip_
+
+---
 
 ### Sublimation Recipes
 
