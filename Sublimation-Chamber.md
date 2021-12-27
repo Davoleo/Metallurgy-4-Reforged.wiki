@@ -6,7 +6,7 @@ You can make this machine through the following recipe:
 
 These gases can give you all kinds of different buffs that last much longer than a regular potions, 
 
-### Interacting with the Chamber:**
+### Interacting with the Chamber:
 
 The Sublimation Chamber has *no GUI*, you can put metal blocks in from the top and any kind of fuel from the front of the block.
 
