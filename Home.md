@@ -1,4 +1,4 @@
-### Welcome to the Metallurgy-4-Reforged wiki!
+# Welcome to the Metallurgy-4-Reforged wiki!
  
 This is wiki might be outdated and missing some things, refer to [#239](https://github.com/Davoleo/Metallurgy-4-Reforged/issues/239) for information about missing content and feel free to ask about it on our [discord server](http://discord.davoleo.net)
 
