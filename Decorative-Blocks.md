@@ -27,7 +27,7 @@ In this mod you can make 7 types of blocks from metal ingots and nuggets:
 
 #### Showcase
 
-![decorative block showcase](./blocks/decoblock_types.png)
+![decorative block showcase](./blocks/decoblock_types.png)<br>
 _Note: Metal shown in the showcase screenshot is **Alduorite**_
 
 ---
