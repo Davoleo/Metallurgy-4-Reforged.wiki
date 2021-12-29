@@ -1,3 +1,5 @@
+# THIS PAGE IS DEPRECATED In favour of the new [Effects](./Effects) Page
+
 ### This section lists the effects of Metallurgy's Armors
 
 * **Mithril Armor** : _Give Glowing to all entities present in a range of 30 blocks_ **[W.I.P. for Server]**;
