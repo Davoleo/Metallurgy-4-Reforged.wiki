@@ -3,12 +3,12 @@
 Many item sets have effects that are based on the theme of the metal, here you can see a list of all effects and their respective description.
 
 _Each effect can be in one of the following categories:_
-1) Any Equipment: can be applied to both armor and tools made of that metal.
-2) Armor: can be applied to armor items made of that metal.
-3) Weapons: can be applied to swords or axes made of that metal.
-4) Pickaxe: can be applied to pickaxes made of that metal.
-5) Tools: can be applied to axes, pickaxes and shovels made of that metal.
-6) Hoe: can be applied to hoes made of that metal.
+1) **Any Equipment**: can be applied to both armor and tools made of that metal.
+2) **Armor**: can be applied to armor items made of that metal.
+3) **Weapons**: can be applied to swords or axes made of that metal.
+4) **Pickaxe**: can be applied to pickaxes made of that metal.
+5) **Tools**: can be applied to axes, pickaxes and shovels made of that metal.
+6) **Hoe**: can be applied to hoes made of that metal.
 
 
 ### Adamantine: The Living Metal
@@ -85,7 +85,7 @@ _Each effect can be in one of the following categories:_
 
 ### Haderoth - The Shape-Shifting Metal
   - **Apex _(weapons)_**: Killing the same mob over and over again grants bonus damage, but killing a different one resets it
-  - **Metamorph _WIP (all equipment)_**: Items have a second life, once they reach 0 durability they're replaced by a new and better version of themselves; <br> Armor pieces will be reborn with higher durability and protection and toughness values; <br> All items will will be reborn higher durability and increased efficiency when breaking blocks, weapons also get a 1 heart permanent bonus damage.<br> (all the other Haderoth effects are enabled after items are reborn, if you disable this the
+  - **Metamorph _(all equipment)_**: Items have a second life, once they reach 0 durability they're replaced by a new and better version of themselves; <br> Armor pieces will be reborn with higher durability and protection and toughness values; <br> All items will will be reborn higher durability and increased efficiency when breaking blocks, weapons also get a 1 heart permanent bonus damage.<br> (all the other Haderoth effects are enabled after items are reborn, if you disable this the
     effects will work out of the box).
   - **Adaptability _(armor)_**: Each armor piece gives has a different: helmet: immunity to hunger effect, chestplate: fire resistence, leggings: immunity to slowness effect, boots: immunity to levitation effect
 
