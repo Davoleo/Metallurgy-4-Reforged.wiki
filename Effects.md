@@ -10,6 +10,7 @@ _Each effect can be in one of the following categories:_
 5) **Tools**: can be applied to axes, pickaxes and shovels made of that metal.
 6) **Hoe**: can be applied to hoes made of that metal.
 
+---
 
 ### Adamantine: The Living Metal
   - **Inclusions _(Any Equipment)_**: Eating food regenerates equipment durability, not eating any food slowly destroys equipment. Durability repair amount depends on how many food points the item gives. Durability decreases with a frequence of 1 to 6 seconds depending on how hungry the player is
