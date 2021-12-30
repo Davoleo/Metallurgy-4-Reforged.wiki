@@ -1,7 +1,7 @@
 ### _Materials.json_ 
-All of the material stats are located in a single file in `\config\metallurgy_reforged\material.json`. Metals are sorted alphabetically. Note that, by default, changes to this file will always overwritten, this is done so that we can update the stats of the metals when releasing a new version of the mod. You can enable editing of the file and subsequently disable the overwriting, in `\config\metallurgy_reforged\general.cfg` under the `# Loads the "material.json" file in the config folder...` section.
+All of the material stats are located in a single file in `\config\metallurgy_reforged\material.json` or [here for the newest version](https://github.com/Davoleo/Metallurgy-4-Reforged/blob/master/src/main/resources/assets/metallurgy/materials.json). Metals are sorted alphabetically. Note that, by default, changes to this file will always overwritten, this is done so that we can update the stats of the metals when releasing a new version of the mod. You can enable editing of the file and subsequently disable the overwriting, in `\config\metallurgy_reforged\general.cfg` under the `# Loads the "material.json" file in the config folder...` section.
 
-This is an example of a entry for a metal in the `materials.json` file:
+This is an example of a entry for a metal 'adamantine' in the `materials.json` file:
 
 ```json
   {
