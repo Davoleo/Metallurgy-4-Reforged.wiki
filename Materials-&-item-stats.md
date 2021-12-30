@@ -1,6 +1,37 @@
 ### _Materials.json_ 
 All of the material stats are located in a single file in `\config\metallurgy_reforged\material.json`. Metals are sorted alphabetically. Note that, by default, changes to this file will always overwritten, this is done so that we can update the stats of the metals when releasing a new version of the mod. You can enable editing of the file and subsequently disable the overwriting, in `\config\metallurgy_reforged\general.cfg` under the `# Loads the "material.json" file in the config folder...` section.
 
+This is an example of a entry for a metal in the `materials.json` file:
+
+```json
+  {
+    "name": "adamantine",
+    "hardness": 11.5,
+    "blast_resistance": 15.0,
+    "ore_harvest_level": 6,
+    "color": "C62C29",
+    "armor_stats": {
+      "damage_reduction": [
+        3,
+        4,
+        5,
+        3
+      ],
+      "enchantability": 8,
+      "durability": 36,
+      "toughness": 3.5,
+      "max_health": 20.0
+    },
+    "tool_stats": {
+      "efficiency": 10.0,
+      "harvest_level": 6,
+      "enchantability": 22,
+      "durability": 2943,
+      "damage": 5.0
+    }
+  },
+```
+
 Below is a guide as to what each individual attribute does and how it affects items in the mod. 
 
 ## Attribute defenitions:
