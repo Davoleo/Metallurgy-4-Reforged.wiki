@@ -1,14 +1,14 @@
 # Welcome to Metallurgy-4-Reforged wiki!
- 
-This is wiki might be outdated and missing some things, refer to [#239](https://github.com/Davoleo/Metallurgy-4-Reforged/issues/239) for information about missing content and feel free to ask about it on our [discord server](http://discord.davoleo.net)
 
-If you're just starting out, be sure to check out the [Getting Started Guide](./Getting-Started-Guide)
+If you're just starting out, to check out the [Getting Started Guide](./Getting-Started-Guide)!
 
 If collapsed, expand the "Pages" box on the right to see all the pages
 
-If you're curious about when each mod feature was implemented checkout the changelog [here](https://github.com/Davoleo/Metallurgy-4-Reforged/blob/master/Changelog.md)
+If you're curious about when each mod feature was implemented read the changelog [here](https://github.com/Davoleo/Metallurgy-4-Reforged/blob/master/Changelog.md)
 
-_Note: If you think something is missing or you have a suggestion, feel free to create an issue and tell us about it! - otherwise you can even edit the wiki by yourself_
+_Note: If you think something is missing or you have a suggestion, feel free to create an issue and tell us about it! - otherwise you can even edit the wiki by yourself, be sure about the changes you're making though._
+
+---
 
 <br><br>
 
