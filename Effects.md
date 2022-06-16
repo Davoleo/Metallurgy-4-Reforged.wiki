@@ -40,8 +40,6 @@ _Each effect can be in one of the following categories:_
   - **Reinforcement _(Armor)_**: Receiving damage sometimes grants resistance but also slowness, at the same time. (Repeated strikes stack the effect, aka slowness I and resistance I become slowness II and resistance II. Can stack up to 3 times, chance based)
   - **Mountain _(Weapons)_**: Tools & weapons act like armor, for example holding a black steel sword while getting attacked will damage the sword but absorb a small portion of the damage.
 
-### Brass: The Reverbing Metal
-
 ### Carmot: The Clockwork Metal
   - **Autonomous _(Tools)_**: Harvesting a block will mine surrounding blocks of the same type in a spheric range
   - **Power User _(Armor)_**: You can comsume and use items faster depending on how many armor pieces you wear; if you wear a full set you also get a Haste III buff
@@ -120,7 +118,7 @@ _Each effect can be in one of the following categories:_
   - **Warp _(armor)_**: Shift + Jump will teleport the player back in time of 2..8 seconds depending on how much armor
     is worn
 
-- **Midasium - The Metal of Greed**
+### Midasium - The Metal of Greed**
   - **Midas Touch _(hoe)_**: Harvesting crops with this hoe will turn the crop drops into gold items (ingots, dusts and
     nuggets) instead.
   - **Bounty _(weapons)_**: Chance based looting effect that stacks with the looting enchantment. All drops have a
@@ -192,7 +190,8 @@ _Each effect can be in one of the following categories:_
   - **Eclipse _(armor)_**: Whether if you're attacked in light or in darkness you either blind and damage enemies with
     fire or evade anymore damage and gain speed boost for a few seconds
   - **Harmony _(weapons)_**: This weapon hits faster in the dark and stronger in the light.
-- **Tartarite - The Paragon of Metals**
+
+### Tartarite - The Paragon of Metals**
   - **Paragon Absorb _(any equipment)_**: Surrounding the item with 4 blocks of another metal will allow it to absorb
     its effects in an increased ratio while also increasing item durability.
 
