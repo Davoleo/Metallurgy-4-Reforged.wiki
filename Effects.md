@@ -28,7 +28,7 @@ _Each effect can be in one of the following categories:_
 
 ### Astral Silver: The Star Metal
   - **Starlight _(Armor)_**: Gives Night Vision and Speed during night time or in the End if the player has the sky above their head depending on how many armor pieces are worn
-  - **Extraterrestrial _(Waeapons)_**: 45% more damage if the player is in another dimension
+  - **Extraterrestrial _(Weapons)_**: 45% more damage if the player is in another dimension
   - **Extraterrestrail _(Tools)_**: Increased speed when breaking blocks in dimensions that aren't the Overworld
 
 ### Atlarus: The Wind Metal
