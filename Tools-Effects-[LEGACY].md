@@ -1,5 +1,7 @@
 # THIS PAGE IS DEPRECATED In favour of the new [Effects](./Effects) Page
 
+**Only refer to this page for Metallurgy Versions older than 1.3.0**
+
 ### This section lists the effects of Metallurgy Tools
 
 ### All the sword effects in the current version of the mod are listed below here:
