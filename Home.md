@@ -1,6 +1,6 @@
 # Welcome to Metallurgy-4-Reforged wiki!
 
-If you're just starting out, to check out the [Getting Started Guide](./Getting-Started-Guide)!
+If you're just starting out, check out the [Getting Started Guide](./Getting-Started-Guide)!
 
 If collapsed, expand the "Pages" box on the right to see all the pages
 
