@@ -43,7 +43,7 @@ Here you can also see whether a metal is **primitive** or is an **alloy**, and i
 _Note: This kind of progression tree is also present in-game in the mod's advancements GUI_
 _Note: Since the tree is **very big** and Github might shrink the preview to make it fit the wiki page you can click on the image to open the source image!_
 
-[![Progression Graph](https://ovo.owo.vc/UvU/ovo/uwU/Uwu)](https://ovo.owo.vc/UvU/ovo/uwU/Uwu)
+[![Progression Graph](https://t.ly/gUEkH)](https://t.ly/1_pBT)
 
 ---
 
